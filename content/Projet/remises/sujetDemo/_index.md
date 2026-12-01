@@ -1,13 +1,13 @@
 +++
-title = "GODOT"
+title = "Hiérarchie mémoire"
 weight = 1
 [params]
-  author = 'Étienne Lapointe'
+  author = 'Thomas Piquet'
 +++
-
-## L'utilisation du moteur de jeu GODOT pour un jeu 2D/3D
-
-Par Étienne Lapointe.
 
 > [!info] 
 > Description du projet et de l'equipe.
+
+## La hiérarchie mémoire dans les microprocesseur généraliste.
+
+Par Thomas Piquet.
